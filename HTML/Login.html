@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/CSS/LoginStyle.css">
+    <title>DiamondCut Motors</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet"/>
+</head>
+<body>
+    <header class="Header">
+        <div class="Navbar">
+            <div class="logo">
+                <img src="../Assets/Logo Black.png" alt="Logo">
+            </div>
+            <div class="menu-icon" onclick="toggleMenu()">
+                <i class="ri-menu-line"></i>
+            </div>
+            <div class="menu">
+                <a href="Home.html">Home</a>
+                <a href="Cars.html">Cars</a>
+                <a href="Showroom.html">Showroom</a>
+                <a href="AboutUs.html">About Us</a>
+                <button type="button" onclick="redirectToLogin()"><span></span>Let's Connect</button>
+            </div>
+        </div>
+    </header>
+
+    <div class="container" id="container">
+        <div class="form-container sign-up">
+            <form id="signUpForm">
+                <h1>Create Account</h1>
+                <input type="text" id="signUpUsername" placeholder="Username">
+                <div id="signUpUsernameError" class="error"></div>
+                <input type="email" id="signUpEmail" placeholder="Email">
+                <div id="signUpEmailError" class="error"></div>
+                <input type="number" id="signUpPhoneNumber" placeholder="Phone Number">
+                <div id="signUpPhoneNumberError" class="error"></div>
+                <input type="password" id="signUpPassword" placeholder="Password">
+                <div id="signUpPasswordError" class="error"></div>
+                <input type="password" id="signUpConfirmPassword" placeholder="Confirm Password">
+                <div id="signUpConfirmPasswordError" class="error"></div>
+                <div class="box">
+                    <input type="checkbox" name="agreement" id="agreement">
+                    <label for="agreement">I agree to the terms and services</label>
+                </div>
+                <div id="signUpAgreementError" class="error"></div>
+                <button type="submit">Sign Up</button>
+            </form>
+        </div>
+
+        <div class="form-container sign-in">
+            <form id="signInForm">
+                <h1>Sign In</h1>
+                <input type="text" id="signInUsername" placeholder="Username">
+                <div id="signInUsernameError" class="error"></div>
+                <input type="email" id="signInEmail" placeholder="Email">
+                <div id="signInEmailError" class="error"></div>
+                <input type="password" id="signInPassword" placeholder="Password">
+                <div id="signInPasswordError" class="error"></div>
+                <button type="submit">Sign In</button>
+            </form>
+        </div>
+
+        <div class="toggle-container">
+            <div class="toggle">
+                <div class="toggle-panel toggle-left">
+                    <img src="../Assets/Logo Black.png" alt="Logo" class="toggle-logo">
+                    <h1>Welcome Back!</h1>
+                    <p>Enter your personal details to continue</p>
+                    <button class="hidden" id="login">Sign In</button>
+                </div>
+
+                <div class="toggle-panel toggle-right">
+                    <img src="../Assets/Logo Black.png" alt="Logo" class="toggle-logo">
+                    <h1>Join Us!</h1>
+                    <p>Register with your personal details to continue</p>
+                    <button class="hidden" id="register">Sign Up</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="cont">
+            <div class="row">
+                <div class="column">
+                    <h4>DiamondCut Motors</h4>
+                    <p>DiamondCut Motors is a prestigious car reseller that provides luxurious vehicles 
+                        throughout Indonesia</p>
+                </div>
+
+                <div class="column">
+                    <h4>Properties</h4>
+                    <ul>
+                        <li><a href="Home.html">Home</a></li>
+                        <li><a href="Cars.html">Cars</a></li>
+                        <li><a href="Showroom.html">Showroom</a></li>
+                        <li><a href="AboutUs.html">About Us</a></li>
+                        <li><a href="Login.html">Login</a></li>
+                    </ul>
+                </div>
+
+                <div class="column">
+                    <h4>Branches</h4>
+                    <ul>
+                        <li>Jakarta</li>
+                        <li>Tangerang</li>
+                        <li>Bandung</li>
+                        <li>Surabaya</li>
+                    </ul>
+                </div>
+            </div>
+            <hr>
+            <div class="ro">
+                <div class="col">
+                    <p>Designed By Michelle Aurelia | 2024</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="/JS/LoginScript.js"></script>
+</body>
+</html>

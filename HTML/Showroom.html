@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/CSS/ShowroomStyle.css">
+    <title>DiamondCut Motors</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet"/>
+</head>
+<body>
+    <header class="Header">
+        <div class="Navbar">
+            <div class="logo">
+                <img src="../Assets/Logo Black.png" alt="Logo">
+            </div>
+            <div class="menu-icon" onclick="toggleMenu()">
+                <i class="ri-menu-line"></i>
+            </div>
+            <div class="menu">
+                <a href="Home.html">Home</a>
+                <a href="Cars.html">Cars</a>
+                <a href="Showroom.html">Showroom</a>
+                <a href="AboutUs.html">About Us</a>
+                <button type="button" onclick="redirectToLogin()"><span></span>Let's Connect</button>
+            </div>
+        </div>
+    </header>
+
+    <div class="jumbotron">
+        <div class="background">
+            <div class="bg-img">
+                <img src="../Assets/Jumbotron.jpeg" alt="background image">
+            </div>
+            <div class="content">
+                <h1>Visit Our Showroom</h1>
+            </div>
+        </div>
+    </div>
+
+    <div class="showroom">
+        <h1>Our Showroom</h1>
+    </div>
+
+    <div class="carousel">
+        <div class="carousel-img" style="display: block;">
+            <img src="../Assets/Showroom5.jpg" alt="img" style="width: 100%; height: 100%;">
+        </div>
+        <div class="carousel-img">
+            <img src="../Assets/Showroom1.jpg" alt="img">
+        </div>
+        <div class="carousel-img">
+            <img src="../Assets/Showroom2.jpg" alt="img">
+        </div>
+        <div class="carousel-img">
+            <img src="../Assets/showroom3.jpg" alt="img">
+        </div>
+        <div class="carousel-img">
+            <img src="../Assets/Showroom4.jpg" alt="img">
+        </div>
+        <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides(1)">&#10095;</a>
+    </div>
+    
+    <div class="box">
+        <span class="dot" onclick="currentSlide(1)"></span>
+        <span class="dot" onclick="currentSlide(2)"></span>
+        <span class="dot" onclick="currentSlide(3)"></span>
+        <span class="dot" onclick="currentSlide(4)"></span>
+        <span class="dot" onclick="currentSlide(5)"></span>
+    </div>
+
+    <div class="address">
+        <h1>123 Dream Street, Jakarta</h1>
+    </div>
+
+    <div class="gallery">
+        <div class="img-row">
+            <img src="../Assets/About1.jpg" alt="img">
+            <img src="../Assets/Showroom1.jpg" alt="img">
+            <img src="../Assets/Showroom2.jpg" alt="img">
+        </div>
+        <div class="img-row">
+            <img src="../Assets/showroom3.jpg" alt="img">
+            <img src="../Assets/Showroom4.jpg" alt="img">
+            <img src="../Assets/Showroom5.jpg" alt="img">
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="column">
+                    <h4>DiamondCut Motors</h4>
+                    <p>DiamondCut Motors is a prestigious car reseller that provides luxurious vehicles 
+                        throughout Indonesia</p>
+                </div>
+
+                <div class="column">
+                    <h4>Properties</h4>
+                    <ul>
+                        <li><a href="Home.html">Home</a></li>
+                        <li><a href="Cars.html">Cars</a></li>
+                        <li><a href="Showroom.html">Showroom</a></li>
+                        <li><a href="AboutUs.html">About Us</a></li>
+                        <li><a href="Login.html">Login</a></li>
+                    </ul>
+                </div>
+
+                <div class="column">
+                    <h4>Branches</h4>
+                    <ul>
+                        <li>Jakarta</li>
+                        <li>Tangerang</li>
+                        <li>Bandung</li>
+                        <li>Surabaya</li>
+                    </ul>
+                </div>
+            </div>
+            <hr>
+            <div class="ro">
+                <div class="col">
+                    <p>Designed By Michelle Aurelia | 2024</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="/JS/ShowroomScript.js"></script>
+</body>
+</html>

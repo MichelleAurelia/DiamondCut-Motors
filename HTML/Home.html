@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/CSS/HomeStyle.css">
+    <script src="/JS/HomeScript.js" defer></script>
+    <title>DiamondCut Motors</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet"/>
+</head>
+<body> 
+    <header class="Header">
+        <div class="Navbar">
+            <div class="logo">
+                <img src="../Assets/Logo Black.png" alt="Logo">
+            </div>
+            <div class="menu-icon" onclick="toggleMenu()">
+                <i class="ri-menu-line"></i>
+            </div>
+            <div class="menu">
+                <a href="Home.html">Home</a>
+                <a href="Cars.html">Cars</a>
+                <a href="Showroom.html">Showroom</a>
+                <a href="AboutUs.html">About Us</a>
+                <button type="button" onclick="redirectToLogin()"><span></span>Let's Connect</button>
+            </div>
+        </div>
+    </header>
+    
+    <div class="main">
+        <div class="video-container">
+            <video autoplay loop muted playsinline class="BackgroundVideo">
+                <source src="../Assets/BackgroundVideo.mp4" type="video/mp4">
+            </video>
+            <div class="content">
+                <h1>DiamondCut Motors</h1>
+                <h2>Luxury in Every Mile</h2>
+            </div>
+        </div>
+    </div>
+
+    <div class="top-tier">
+        <h1 class="title">
+            Our Featured Cars
+        </h1>
+    </div>
+
+    <div class="wrapper">
+        <i id="left" class="ri-arrow-left-wide-fill"></i>
+        <ul class="carousel">
+            <li class="card">
+                <div class="img"><img src="../Assets/GClassNobg.png" alt="Mercedes Benz G-Class" draggable="false"></div>
+                <h2>Mercedes Benz G63</h2>
+                <h3>$190.000</h3>
+            </li>
+
+            <li class="card">
+                <div class="img"><img src="../Assets/PorscheGT3RSnobg.png" alt="Porsche GT3 RS" draggable="false"></div>
+                <h2>Porsche GT3 RS</h2>
+                <h3>$190.000</h3>
+            </li>
+
+            <li class="card">
+                <div class="img"><img src="../Assets/RollsRoycePhantomnobg.png" alt="Rolls Royce Phantom" draggable="false"></div>
+                <h2>Rolls Royce Phantom</h2>
+                <h3>$190.000</h3>
+            </li>
+
+            <li class="card">
+                <div class="img"><img src="../Assets/Ferrari SF90.png" alt="Ferrari SF90" draggable="false"></div>
+                <h2>Ferrari SF90</h2>
+                <h3>$190.000</h3>
+            </li>
+
+            <li class="card">
+                <div class="img"><img src="../Assets/BMWM4Competitionnobg.png" alt="BMW M4 Competition" draggable="false"></div>
+                <h2>BMW M4 Competition</h2>
+                <h3>$190.000</h3>
+            </li>
+        </ul>
+        <i id="right" class="ri-arrow-right-wide-fill"></i>
+    </div>
+
+    <div class="featured">
+        <h1>Our Top Tier Cars</h1>
+    </div>
+
+    <div class="gallery">
+        <div class="img-row">
+            <img src="../Assets/audi1.jpg" alt="img">
+            <img src="../Assets/ferrari1.jpg" alt="img">
+            <img src="../Assets/mercy.jpg" alt="img">
+        </div>
+        <div class="img-row">
+            <img src="../Assets/rolls1.jpg" alt="img">
+            <img src="../Assets/ferrari2.jpg" alt="img">
+            <img src="../Assets/rolls2.jpg" alt="img">
+        </div>
+    </div>
+    
+
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="column">
+                    <h4>DiamondCut Motors</h4>
+                    <p>DiamondCut Motors is a prestigious car reseller that provides luxurious vehicles 
+                        throughout Indonesia</p>
+                </div>
+
+                <div class="column">
+                    <h4>Properties</h4>
+                    <ul>
+                        <li><a href="Home.html">Home</a></li>
+                        <li><a href="Cars.html">Cars</a></li>
+                        <li><a href="Showroom.html">Showroom</a></li>
+                        <li><a href="AboutUs.html">About Us</a></li>
+                        <li><a href="Login.html">Login</a></li>
+                    </ul>
+                </div>
+
+                <div class="column">
+                    <h4>Branches</h4>
+                    <ul>
+                        <li>Jakarta</li>
+                        <li>Tangerang</li>
+                        <li>Bandung</li>
+                        <li>Surabaya</li>
+                    </ul>
+                </div>
+            </div>
+            <hr>
+            <div class="ro">
+                <div class="col">
+                    <p>Designed By Michelle Aurelia | 2024</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

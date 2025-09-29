@@ -1,0 +1,380 @@
+body {
+    margin: 0;
+    font-family: 'Quicksand', sans-serif;
+}
+
+.Header {
+    background-color: white;
+    color: black;
+    padding: 10px 0;
+    box-sizing: border-box;
+    height: 75px;
+    z-index: 10;
+    position: relative;
+}
+
+.Navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 90%;
+    height: 55px;
+    margin: auto;
+}
+
+.logo img {
+    height: 50px;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+}
+
+.menu a {
+    color: black;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 16px;
+}
+
+.menu a:hover {
+    color: gray;
+}
+
+.menu button {
+    font-family: 'Quicksand';
+}
+
+button {
+    width: 150px;
+    height: 50px;
+    padding: 0;
+    text-align: center;
+    margin: 20px 10px;
+    border: 2px solid black;
+    background: transparent;
+    color: black;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+span {
+    background: black;
+    height: 100%;
+    width: 0;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    z-index: -1;
+    transition: 0.5s;
+}
+
+button:hover span {
+    width: 100%;
+}
+
+button:hover {
+    border: none;
+    background-color: black;
+    color: white;
+}
+
+.jumbotron {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    height: 100vh; 
+}
+
+.jumbotron .background::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1;
+}
+
+.showroom h1 {
+    text-align: center;
+    font-size: 50px;
+}
+
+.bg-img img {
+    width: 100%;
+    height: 100vh; 
+    object-fit: cover; 
+    display: block;
+}
+
+.content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    z-index: 2;
+}
+
+.content h1 {
+    font-size: 100px;
+    margin: 0;
+    color: white;
+}
+
+.carousel {
+    position: relative;
+    width: 100%;
+    height: 100vh; 
+    overflow: hidden;
+    background: #2c3e50;
+}
+
+.carousel-img {
+    display: none;
+    height: 100%;
+    width: 100%;
+}
+
+.carousel-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+}
+
+.carousel-img:first-of-type {
+    display: block;
+}
+
+.prev, .next {
+    position: absolute;
+    top: 50%;
+    transform: translate(0, -50%);
+    padding: 15px;
+    cursor: pointer;
+    color: #fff;
+    transition: 0.1s;
+    user-select: none;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.prev:hover, .next:hover {
+    color: white;
+}
+
+.next {
+    right: 0;
+}
+
+.box {
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%);
+    bottom: 20px;
+    cursor: pointer;
+}
+
+.dot {
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+    border: 3px solid #fff;
+    border-radius: 50%;
+    margin: 0 10px;
+    cursor: pointer;
+}
+
+.active, .dot:hover {
+    border-color: black;
+}
+
+.fade {
+    -webkit-animation-name: fade;
+    -webkit-animation-duration: 1.5s;
+    animation-name: fade;
+    animation-duration: 1.5s;
+}
+
+@-webkit-keyframes fade {
+    from {opacity: 0.8;}
+    to {opacity: 1;}
+}
+
+@keyframes fade {
+    from {opacity: 0.8;}
+    to {opacity: 1;}
+}
+
+@media screen and (max-width: 800px) {
+    .carousel-img {
+        height: 500px;
+    }
+}
+
+.address h1 {
+    text-align: center;
+    font-size: 50px;
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between; 
+    padding: 20px;
+}
+
+.img-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between; 
+    width: 100%;
+    margin: 0; 
+    padding: 0; 
+}
+
+.img-row img {
+    width: calc(33.33% - 10px); 
+    margin-bottom: 15px;
+    transition: transform 0.3s ease;
+}
+
+.img-row img:hover {
+    transform: scale(1.05);
+}
+
+@media screen and (max-width: 768px) {
+    .img-row img {
+        width: calc(50% - 10px); 
+    }
+
+    .content h1 {
+        font-size: 50px;
+        margin: 0;
+        color: white;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .img-row img {
+        width: 100%; 
+        margin-bottom: 15px;
+    }
+}
+
+footer {
+    background-color: black;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 100px;
+}
+
+.column ul {
+    list-style: none;
+}
+
+.column h4 {
+    color: white;
+    margin-bottom: 25px;
+    font-size: 22px;
+    position: relative;
+}
+
+.column p {
+    color: white;
+    position: relative;
+}
+
+.column h4::before {
+    content: '';
+    width: 70px;
+    height: 2px;
+    position: absolute;
+    background-color: white;
+    bottom: -10px;
+}
+
+.column ul li {
+    padding: 10px 0;
+}
+
+.column ul li {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.5s;
+}
+
+.column ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.5s;
+}
+
+.column ul li a:hover {
+    color: gray;
+}
+
+.menu-icon {
+    display: none;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.col p {
+    color: white;
+}
+
+.ro {
+    padding: 10px 100px;
+}
+
+@media screen and (max-width: 600px) {
+    footer .row {
+        flex-direction: column;
+        padding: 20px 30px;
+    }
+
+    footer .column {
+        margin-left: 20px;
+        margin-bottom: 20px;
+    }
+}
+
+.menu-icon {
+    display: none;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+@media screen and (max-width: 768px) {
+    .menu {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        background-color: rgba(255, 255, 255, 0.9);
+        backdrop-filter: blur(10px);
+        padding: 20px 0;
+        z-index: 5;
+    }
+
+    .menu a {
+        margin: 10px 0;
+        text-align: center;
+    }
+
+    .menu-icon {
+        display: block;
+    }
+}

@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/CSS/CarsStyle.css">
+    <title>DiamondCut Motors</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet"/>
+</head>
+<body>
+    <header class="Header">
+        <div class="Navbar">
+            <div class="logo">
+                <img src="../Assets/Logo Black.png" alt="Logo">
+            </div>
+            <div class="menu-icon" onclick="toggleMenu()">
+                <i class="ri-menu-line"></i>
+            </div>
+            <div class="menu">
+                <a href="Home.html">Home</a>
+                <a href="Cars.html">Cars</a>
+                <a href="Showroom.html">Showroom</a>
+                <a href="AboutUs.html">About Us</a>
+                <button type="button" onclick="redirectToLogin()"><span></span>Let's Connect</button>
+            </div>
+        </div>
+    </header>
+
+    <div class="jumbotron">
+        <div class="background">
+            <div class="bg-img">
+                <img src="../Assets/Showroom5.jpg" alt="background image">
+            </div>
+            <div class="content">
+                <h1>Find Your Dream Vehicles!</h1>
+            </div>
+        </div>
+    </div>
+
+    <div class="newtitle">
+        <h1>New Vehicles</h1>
+    </div>
+
+    <div class="wrapper">
+        <i id="left" class="ri-arrow-left-wide-fill"></i>
+        <ul class="carousel">
+            <li class="card">
+                <div class="img"><img src="../Assets/Audi.png" alt="img" draggable="false"></div>
+            </li>
+
+            <li class="card">
+                <div class="img"><img src="../Assets/BMW.png" alt="img" draggable="false"></div>
+            </li>
+
+            <li class="card">
+                <div class="img"><img src="../Assets/Bugatti.png" alt="img" draggable="false"></div>
+            </li>
+
+            <li class="card">
+                <div class="img"><img src="../Assets/Ferrari.png" alt="img" draggable="false"></div>
+            </li>
+
+            <li class="card">
+                <div class="img"><img src="../Assets/MercedesBenz.png" alt="img" draggable="false"></div>
+            </li>
+
+            <li class="card">
+                <div class="img"><img src="../Assets/Porsche.png" alt="img" draggable="false"></div>
+            </li>
+
+            <li class="card">
+                <div class="img"><img src="../Assets/RollsRoyce.png" alt="img" draggable="false"></div>
+            </li>
+        </ul>
+        <i id="right" class="ri-arrow-right-wide-fill"></i>
+    </div>
+
+    <div class="container">
+        <div class="car">
+            <img src="../Assets/AudiA6.jpg" alt="Audi A6">
+            <div class="info-cont">
+                <div class="info">
+                    <div class="price">
+                        <h5>$190.000</h5>
+                    </div>
+                    <h2>Audi A6</h2>
+                    <button class="btn-2 btn-car">
+                        <p>Book Now</p>
+                        <i class="ri-phone-line"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="car">
+            <img src="../Assets/AudiQ3SportbackSUV.jpg" alt="Audi Q3">
+            <div class="info-cont">
+                <div class="info">
+                    <div class="price">
+                        <h5>$190.000</h5>
+                    </div>
+                    <h2>Audi Q3 SUV</h2>
+                    <button class="btn-2 btn-car">
+                        <p>Book Now</p>
+                        <i class="ri-phone-line"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="car">
+            <img src="../Assets/BugattiChiron.jpg" alt="Bugatti Chiron">
+            <div class="info-cont">
+                <div class="info">
+                    <div class="price">
+                        <h5>$190.000</h5>
+                    </div>
+                    <h2>Bugatti Chiron</h2>
+                    <button class="btn-2 btn-car">
+                        <p>Book Now</p>
+                        <i class="ri-phone-line"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+            
+        <div class="car">
+            <img src="../Assets/FerrariF8Spider.jpg" alt="Ferrari F8 Spider">
+            <div class="info-cont">
+                <div class="info">
+                    <div class="price">
+                        <h5>$190.000</h5>
+                    </div>
+                    <h2>Ferrari F8 Spider</h2>
+                    <button class="btn-2 btn-car">
+                        <p>Book Now</p>
+                        <i class="ri-phone-line"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="car">
+            <img src="../Assets/FerrariF8Tributo.jpg" alt="Ferrari F8 Tributo">
+            <div class="info-cont">
+                <div class="info">
+                    <div class="price">
+                        <h5>$190.000</h5>
+                    </div>
+                    <h2>Ferrari F8 Tributo</h2>
+                    <button class="btn-2 btn-car">
+                        <p>Book Now</p>
+                        <i class="ri-phone-line"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="car">
+            <img src="../Assets/MercedesBenzG-Class.jpg" alt="Mercedes Benz G-Class">
+            <div class="info-cont">
+                <div class="info">
+                    <div class="price">
+                        <h5>$190.000</h5>
+                    </div>
+                    <h2>Mercedes Benz G-Class</h2>
+                    <button class="btn-2 btn-car">
+                        <p>Book Now</p>
+                        <i class="ri-phone-line"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="car">
+            <img src="../Assets/MercedesBenzS-Class.jpg" alt="Mercedes Benz S-Class">
+            <div class="info-cont">
+                <div class="info">
+                    <div class="price">
+                        <h5>$190.000</h5>
+                    </div>
+                    <h2>Mercedes Benz S-Class</h2>
+                    <button class="btn-2 btn-car">
+                        <p>Book Now</p>
+                        <i class="ri-phone-line"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="car">
+            <img src="../Assets/PorschePanamera.jpg" alt="Porsche Panamera">
+            <div class="info-cont">
+                <div class="info">
+                    <div class="price">
+                        <h5>$190.000</h5>
+                    </div>
+                    <h2>Porsche Panamera</h2>
+                    <button class="btn-2 btn-car">
+                        <p>Book Now</p>
+                        <i class="ri-phone-line"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="car">
+            <img src="../Assets/Porschetaycan.jpg" alt="Porsche Taycan">
+            <div class="info-cont">
+                <div class="info">
+                    <div class="price">
+                        <h5>$190.000</h5>
+                    </div>
+                    <h2>Porsche Taycan</h2>
+                    <button class="btn-2 btn-car">
+                        <p>Book Now</p>
+                        <i class="ri-phone-line"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="car">
+            <img src="../Assets/RollsRoycePhantom.jpg" alt="Rolls Royce Phantom">
+            <div class="info-cont">
+                <div class="info">
+                    <div class="price">
+                        <h5>$190.000</h5>
+                    </div>
+                    <h2>Rolls Royce Phantom</h2>
+                    <button class="btn-2 btn-car">
+                        <p>Book Now</p>
+                        <i class="ri-phone-line"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="car">
+            <img src="../Assets/RollsRoyceSpectre.jpg" alt="Rolls Royce Spectre">
+            <div class="info-cont">
+                <div class="info">
+                    <div class="price">
+                        <h5>$190.000</h5>
+                    </div>
+                    <h2>Rolls Royce Spectre</h2>
+                    <button class="btn-2 btn-car">
+                        <p>Book Now</p>
+                        <i class="ri-phone-line"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="car">
+            <img src="../Assets/PorscheGT3RS.jpg" alt="Porsche GT3 RS">
+            <div class="info-cont">
+                <div class="info">
+                    <div class="price">
+                        <h5>$190.000</h5>
+                    </div>
+                    <h2>Porsche GT3 RS</h2>
+                    <button class="btn-2 btn-car">
+                        <p>Book Now</p>
+                        <i class="ri-phone-line"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="newtitle">
+        <h1>Used Vehicles</h1>  
+    </div>
+
+    <div class="container">
+        <div class="car">
+            <img src="../Assets/audi1.jpg" alt="Audi R8 GT RWD">
+            <div class="info-cont">
+                <div class="info">
+                    <div class="price">
+                        <h5>$190.000</h5>
+                    </div>
+                    <h2>Audi R8 GT RWD</h2>
+                    <button class="btn-2 btn-car">
+                        <p>Book Now</p>
+                        <i class="ri-phone-line"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="car">
+            <img src="../Assets/audi2.jpg" alt="Audi R8">
+            <div class="info-cont">
+                <div class="info">
+                    <div class="price">
+                        <h5>$190.000</h5>
+                    </div>
+                    <h2>Audi R8</h2>
+                    <button class="btn-2 btn-car">
+                        <p>Book Now</p>
+                        <i class="ri-phone-line"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="car">
+            <img src="../Assets/bmw1.jpg" alt="BMW I7 XDRIVE60">
+            <div class="info-cont">
+                <div class="info">
+                    <div class="price">
+                        <h5>$190.000</h5>
+                    </div>
+                    <h2>BMW I7 XDRIVE60</h2>
+                    <button class="btn-2 btn-car">
+                        <p>Book Now</p>
+                        <i class="ri-phone-line"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+            
+        <div class="car">
+            <img src="../Assets/bmw2.jpg" alt="BMW M2 Competition">
+            <div class="info-cont">
+                <div class="info">
+                    <div class="price">
+                        <h5>$190.000</h5>
+                    </div>
+                    <h2>BMW M2 Competition</h2>
+                    <button class="btn-2 btn-car">
+                        <p>Book Now</p>
+                        <i class="ri-phone-line"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="car">
+            <img src="../Assets/ferrari1.jpg" alt="Ferrari Purosangue">
+            <div class="info-cont">
+                <div class="info">
+                    <div class="price">
+                        <h5>$190.000</h5>
+                    </div>
+                    <h2>Ferrari Purosangue</h2>
+                    <button class="btn-2 btn-car">
+                        <p>Book Now</p>
+                        <i class="ri-phone-line"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="car">
+            <img src="../Assets/ferrari2.jpg" alt="Ferrari SF90 Spider">
+            <div class="info-cont">
+                <div class="info">
+                    <div class="price">
+                        <h5>$190.000</h5>
+                    </div>
+                    <h2>Ferrari SF90 Spider</h2>
+                    <button class="btn-2 btn-car">
+                        <p>Book Now</p>
+                        <i class="ri-phone-line"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="car">
+            <img src="../Assets/mercy.jpg" alt="Mercedes Benz V300d">
+            <div class="info-cont">
+                <div class="info">
+                    <div class="price">
+                        <h5>$190.000</h5>
+                    </div>
+                    <h2>Mercedes Benz V300d</h2>
+                    <button class="btn-2 btn-car">
+                        <p>Book Now</p>
+                        <i class="ri-phone-line"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="car">
+            <img src="../Assets/mercy2.jpg" alt="Mercedes Benz Maybach GLS 600">
+            <div class="info-cont">
+                <div class="info">
+                    <div class="price">
+                        <h5>$190.000</h5>
+                    </div>
+                    <h2>Mercedes Benz Maybach GLS 600</h2>
+                    <button class="btn-2 btn-car">
+                        <p>Book Now</p>
+                        <i class="ri-phone-line"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="car">
+            <img src="../Assets/rolls1.jpg" alt="Rolls Royce Phantom II">
+            <div class="info-cont">
+                <div class="info">
+                    <div class="price">
+                        <h5>$190.000</h5>
+                    </div>
+                    <h2>Rolls Royce Phantom II</h2>
+                    <button class="btn-2 btn-car">
+                        <p>Book Now</p>
+                        <i class="ri-phone-line"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="car">
+            <img src="../Assets/rolls2.jpg" alt="Rolls Royce Spectre">
+            <div class="info-cont">
+                <div class="info">
+                    <div class="price">
+                        <h5>$190.000</h5>
+                    </div>
+                    <h2>Rolls Royce Spectre</h2>
+                    <button class="btn-2 btn-car">
+                        <p>Book Now</p>
+                        <i class="ri-phone-line"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="car">
+            <img src="../Assets/bugatti chivron.png" alt="Bugatti Chiron">
+            <div class="info-cont">
+                <div class="info">
+                    <div class="price">
+                        <h5>$190.000</h5>
+                    </div>
+                    <h2>Bugatti Chiron</h2>
+                    <button class="btn-2 btn-car">
+                        <p>Book Now</p>
+                        <i class="ri-phone-line"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="car">
+            <img src="../Assets/bugatti veyron.jpg" alt="Bugatti Veyron">
+            <div class="info-cont">
+                <div class="info">
+                    <div class="price">
+                        <h5>$190.000</h5>
+                    </div>
+                    <h2>Bugatti Veyron</h2>
+                    <button class="btn-2 btn-car">
+                        <p>Book Now</p>
+                        <i class="ri-phone-line"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="column">
+                <h4>DiamondCut Motors</h4>
+                <p>DiamondCut Motors is a prestigious car reseller that provides luxurious vehicles 
+                    throughout Indonesia</p>
+            </div>
+
+            <div class="column">
+                <h4>Properties</h4>
+                <ul>
+                    <li><a href="Home.html">Home</a></li>
+                    <li><a href="Cars.html">Cars</a></li>
+                    <li><a href="Showroom.html">Showroom</a></li>
+                    <li><a href="AboutUs.html">About Us</a></li>
+                    <li><a href="Login.html">Login</a></li>
+                </ul>
+            </div>
+
+            <div class="column">
+                <h4>Branches</h4>
+                <ul>
+                    <li>Jakarta</li>
+                    <li>Tangerang</li>
+                    <li>Bandung</li>
+                    <li>Surabaya</li>
+                </ul>
+            </div>
+        </div>
+        <hr>
+        <div class="ro">
+            <div class="col">
+                <p>Designed By Michelle Aurelia | 2024</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/JS/CarsScript.js"></script>
+</body>
+</html>
